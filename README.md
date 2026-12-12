@@ -21,7 +21,7 @@ Ensure you have the following installed on your system:
    ```
 2. Navigate into the repository:
    ```sh
-   cd loki-fundamentals
+   cd grafana-loki
    ```
 3. Start Loki, Grafana, and Alloy using Docker Compose:
    ```sh
