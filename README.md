@@ -17,7 +17,7 @@ Ensure you have the following installed on your system:
 
 1. Clone this repository:
    ```sh
-   git clone https://github.com/grafana/loki-fundamentals.git -b getting-started
+   git clone https://github.com/ahmaddanni/grafana-loki.git -b getting-started
    ```
 2. Navigate into the repository:
    ```sh
